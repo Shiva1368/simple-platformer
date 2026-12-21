@@ -1,19 +1,22 @@
 # Human Evolution
 
-A mobile-friendly 2D platformer built with HTML5 Canvas and vanilla JavaScript.
+A 2D platformer built with HTML5 Canvas and vanilla JavaScript. No libraries, no build step.
+
+Run the game through five handcrafted eras: forest, desert, ice, volcano and sky.
+Collect gems, hit the glowing totems for Evolution Orbs, and defeat the Magma Golem.
 
 ## Features
-- Five themed levels: forest, desert, ice, volcano, and sky
-- Double jump, leaf glide, ice-slide physics, moving platforms, and checkpoints
+- 5 levels with unique themes, enemies, hazards and a boss fight
+- Double jump, leaf glide and ice-slide physics
+- Moving platforms, checkpoints (campfires), power-ups
 - Touch controls and automatic landscape mode for phones
-- Enemies, hazards, power-ups, and a boss fight
-- Saved progress, settings, and pause menu
-
-## Run locally
-Open `index.html` in a modern browser. No build step or external libraries are required.
+- Settings and pause menu, saved progress
 
 ## Controls
 - Move: Arrow keys or A / D
-- Jump: Space or Up; press again in the air to double-jump
+- Jump: Space or Up (press again in the air to double jump, then hold to glide)
 - Pause: Esc or P
-- Mobile: on-screen touch controls
+- Phone: on-screen buttons
+
+## Run
+Open `index.html` in any modern browser.
